@@ -1,3 +1,6 @@
 [submodule "Models"]
 	path = Models
 	url = https://github.com/UniMaaS-project-eu/Models.git
+[submodule "Approach_Framework"]
+	path = Approach_Framework
+	url = https://github.com/UniMaaS-project-eu/Approach_Framework.git
