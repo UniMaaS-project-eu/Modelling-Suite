@@ -1,6 +1,18 @@
 [submodule "Models"]
-	path = Models
+	path = Formal_Models/Models
 	url = https://github.com/UniMaaS-project-eu/Models.git
 [submodule "Approach_Framework"]
 	path = Approach_Framework
 	url = https://github.com/UniMaaS-project-eu/Approach_Framework.git
+[submodule "Intent-based_servitisation/UniMaaS-Intent-to-Requirement-Model-Dataset"]
+	path = Intent-based_servitisation/UniMaaS-Intent-to-Requirement-Model-Dataset
+	url = https://github.com/UniMaaS-project-eu/UniMaaS-Intent-to-Requirement-Model-Dataset
+[submodule "Intent-based_servitisation/Requirement_Models"]
+	path = Intent-based_servitisation/Requirement_Models
+	url = https://github.com/UniMaaS-project-eu/Requirement_Models
+[submodule "Intent-based_servitisation/UniMaaS-chatbot-Interface"]
+	path = Intent-based_servitisation/UniMaaS-chatbot-Interface
+	url = https://github.com/UniMaaS-project-eu/UniMaaS-chatbot-Interface
+[submodule "Formal_Models/WP5-QUB-Aegean"]
+	path = Formal_Models/WP5-QUB-Aegean
+	url = https://github.com/UniMaaS-project-eu/WP5-QUB-Aegean
