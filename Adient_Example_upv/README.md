@@ -6,18 +6,23 @@ The Python modules support static flow optimisation, daily simulation with trans
 
 ## Run the UPV example
 
-From this folder, use Python 3.10 or later.
+Use Python 3.10 or later. Install the package once from this folder.
 
 ```text
 python -m pip install .
+```
+
+### Open and run the example
+
+Open [UPV_example.py](UPV_example.py) in your Python editor and run the file. In Spyder, press **F5**. The script displays the figures and saves them with the daily freight-cost CSV in the `results` folder beside the script. You can install the package from Spyder's IPython Console by running `%pip install .` from this folder.
+
+### Run from a terminal
+
+```text
 python -m upv.upv_example --output-dir results
 ```
 
 The example runs for 20 days and saves three network figures, a trajectory figure and `daily_transport_cost.csv`. It starts with 100 containers at each plant and steady arrivals already in transit. The default run reports a static minimum fleet of 2,635 containers, a simulated fleet of 4,235 and an estimated freight cost of €33,210 per day. Add `--mpc` to run the feedback controller, `--days N` to change the duration, or `--show` to open the figures.
-
-### Run from Spyder
-
-Open the `UPV_example.py` file beside this README and press **F5**. It shows the figures and saves outputs in `results` beside the script. If you need the dependencies, run `%pip install .` once in Spyder's IPython Console after changing its working directory to this folder.
 
 ## Define and run a custom network
 
