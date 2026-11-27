@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "upv-container-network"
+version = "0.1.0"
+description = "UPV container-network simulation, static flows, MPC, and freight costing"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.11", "matplotlib>=3.7"]
+
+[project.scripts]
+upv-example = "upv.upv_example:main"
+
+[tool.setuptools.packages.find]
+include = ["upv"]
